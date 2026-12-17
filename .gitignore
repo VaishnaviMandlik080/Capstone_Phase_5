@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local dependency/build artifacts
+backend/wheels/
+*.whl
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Docker/Kubernetes local state
+kubeconfig
