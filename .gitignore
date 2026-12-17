@@ -4,6 +4,10 @@ __pycache__/
 .venv/
 venv/
 
+# Node
+node_modules/
+frontend/dist/
+
 # Local dependency/build artifacts
 backend/wheels/
 *.whl
